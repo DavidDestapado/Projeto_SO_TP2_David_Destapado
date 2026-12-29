@@ -1,0 +1,5 @@
+Linhas sem exatamente 2 colunas:
+0
+contracao: abreviaturas repetidas 0, palavras repetidas 0
+truncagem: abreviaturas repetidas 0, palavras repetidas 0
+metodo3: abreviaturas repetidas 0, palavras repetidas 0
