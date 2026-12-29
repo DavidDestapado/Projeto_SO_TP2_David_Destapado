@@ -1,0 +1,9 @@
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+7.0.0-44-generic
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+CPU(s):                                  4
+Model name:                              AMD Ryzen 7 5700U with Radeon Graphics
+               total        used        free      shared  buff/cache   available
+Mem:           4.2Gi       2.1Gi       262Mi        88Mi       2.1Gi       2.1Gi
+Compilação: gcc -Wall -pthread (sem opções de otimização)
